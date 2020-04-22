@@ -1,2 +1,1 @@
-# python-snippets
-Python Snippets
+# Python Snippets
